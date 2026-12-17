@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Home</title>
+    <script defer src="script.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        #blog-content { display: none; margin-top: 20px; }
+        .back-btn { display: block; margin-top: 10px; color: blue; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to My Blog</h1>
+    
+    <!-- Blog List -->
+    <ul id="blog-list"></ul>
+
+    <!-- Blog Content (Initially Hidden) -->
+    <div id="blog-content">
+        <h2 id="blog-title"></h2>
+        <p id="blog-text"></p>
+        <span class="back-btn" onclick="showBlogList()">⬅ Back to Blog Home</span>
+    </div>
+
+</body>
+</html>
+
+</html>
